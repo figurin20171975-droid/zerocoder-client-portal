@@ -1,0 +1,9 @@
+services:
+  portal:
+    build: .
+    container_name: zerocoder-portal
+    ports:
+      - "127.0.0.1:8775:8776"
+    volumes:
+      - ./runtime:/app/runtime
+    restart: unless-stopped
